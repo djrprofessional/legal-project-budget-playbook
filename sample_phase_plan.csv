@@ -1,0 +1,6 @@
+phase,partner_hours,associate_hours,staff_attorney_hours,vendor_hours
+Early Case Assessment,20,40,10,0
+Discovery,25,120,160,60
+Depositions,18,45,25,0
+Motions,22,65,30,0
+Trial Prep,30,90,80,40
